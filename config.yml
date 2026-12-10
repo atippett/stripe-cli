@@ -39,6 +39,9 @@ platform:
   ttp:
     account: "acct_1EN24zFPddEoAyG1"
 
+  slickus:
+    account: "acct_1Sfr0UJZIeaetAqs"
+
 commands:
   "account.setting.network-cost.enable":
     test_env: prod
